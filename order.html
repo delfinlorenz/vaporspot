@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Send an order request to VAPOR SPOT in Estancia, Iloilo. Choose clothing, slipper or cap sizes.">
+  <title>Order | VAPOR SPOT — Estancia, Iloilo</title>
+  <link rel="icon" type="image/jpeg" href="pictures/vaporspot.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/order.css">
+</head>
+<body class="order-page">
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="Vapor Spot home"><span class="brand-mark">V<span>.</span>S</span><span class="brand-name">VAPOR<br>SPOT</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="index.html#collections">Collections</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+      <a class="nav-cta active" href="order.html">Order now <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="order-hero">
+      <div class="order-hero-image" aria-hidden="true"></div>
+      <div class="order-hero-shade"></div>
+      <div class="order-hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> VAPOR SPOT · ESTANCIA, ILOILO</p>
+        <h1>MAKE IT<br><em>YOURS.</em></h1>
+        <p>Choose your item, select your size, and send us your order request.</p>
+      </div>
+      <span class="order-hero-index">ORDER DESK / 01</span>
+    </section>
+
+    <section class="order-layout">
+      <div class="order-intro">
+        <p class="eyebrow">01 / ORDER REQUEST</p>
+        <h2>Find your<br><em>right fit.</em></h2>
+        <p>Fill in the details below. Your request will be prepared for you to send to Vapor Spot through our Facebook page. We’ll confirm availability and the final details with you.</p>
+        <div class="size-guide">
+          <p class="eyebrow">QUICK SIZE GUIDE</p>
+          <div class="size-guide-row"><span>CLOTHING</span><strong>XS — S — M — L — XL — XXL</strong></div>
+          <div class="size-guide-row"><span>SLIPPERS</span><strong>37 — 38 — 39 — 40 — 41 — 42 — 43 — 44 — 45</strong></div>
+          <div class="size-guide-row"><span>CAPS</span><strong>S — M — L — XL</strong></div>
+        </div>
+      </div>
+
+      <form class="order-form" id="order-form">
+        <div class="form-heading"><span>V.S / ORDER FORM</span><span>FIELDS WITH * REQUIRED</span></div>
+        <label for="customer-name">YOUR NAME *</label>
+        <input id="customer-name" name="customerName" type="text" placeholder="Enter your full name" autocomplete="name" required>
+
+        <label for="customer-phone">CONTACT NUMBER *</label>
+        <input id="customer-phone" name="customerPhone" type="tel" placeholder="09XX XXX XXXX" autocomplete="tel" required>
+
+        <label for="item-category">WHAT ARE YOU ORDERING? *</label>
+        <select id="item-category" name="category" required>
+          <option value="Clothing">Clothing</option>
+          <option value="Slippers">Slippers</option>
+          <option value="Caps">Caps</option>
+        </select>
+
+        <div class="product-picker" aria-labelledby="product-picker-title">
+          <div class="product-picker-heading">
+            <div><p class="eyebrow">PICK FROM OUR PHOTOS</p><h3 id="product-picker-title">Choose a product</h3></div>
+            <span class="product-picker-note">TAP A PHOTO TO SELECT</span>
+          </div>
+          <div class="product-grid" id="product-grid">
+            <button class="product-option" type="button" data-name="Classic Graphic Tee" data-category="Clothing" aria-pressed="false">
+              <img src="pictures/814575152_122294614832059466_5207917474777859004_n.jpg" alt="Graphic T-shirt product">
+              <span>Graphic Tee</span><small>CLOTHING</small>
+            </button>
+            <button class="product-option" type="button" data-name="Essential Streetwear Shirt" data-category="Clothing" aria-pressed="false">
+              <img src="pictures/813901328_122294616620059466_522475741462079061_n.jpg" alt="Streetwear shirts product">
+              <span>Streetwear Shirt</span><small>CLOTHING</small>
+            </button>
+            <button class="product-option" type="button" data-name="Casual Slippers" data-category="Slippers" aria-pressed="false">
+              <img src="pictures/814740737_122294614148059466_6879308955113678338_n.jpg" alt="Slippers product">
+              <span>Casual Slippers</span><small>SLIPPERS</small>
+            </button>
+            <button class="product-option" type="button" data-name="Everyday Slippers" data-category="Slippers" aria-pressed="false">
+              <img src="pictures/903612857_122303361200059466_4154983222789508648_n.jpg" alt="Colorful slippers collection">
+              <span>Slippers Collection</span><small>SLIPPERS</small>
+            </button>
+            <button class="product-option" type="button" data-name="Baseball Cap" data-category="Caps" aria-pressed="false">
+              <img src="pictures/855503828_122299945268059466_5019091587249821579_n.jpg" alt="Baseball caps product">
+              <span>Baseball Cap</span><small>CAPS</small>
+            </button>
+            <button class="product-option" type="button" data-name="Streetwear Caps" data-category="Caps" aria-pressed="false">
+              <img src="pictures/859475449_122299945292059466_8662911097288624940_n.jpg" alt="Streetwear caps collection">
+              <span>Streetwear Caps</span><small>CAPS</small>
+            </button>
+          </div>
+          <p class="selected-product" id="selected-product" aria-live="polite">No product photo selected. You can also type an item name below.</p>
+        </div>
+
+        <label for="item-name">ITEM / DESIGN *</label>
+        <input id="item-name" name="itemName" type="text" placeholder="Choose a photo above or describe the item" required>
+
+        <label for="item-size">SELECT SIZE *</label>
+        <select id="item-size" name="size" required aria-describedby="size-help">
+          <option value="">Choose a size</option>
+        </select>
+        <small class="field-help" id="size-help">Choose a category to see its available size options.</small>
+
+        <div class="form-row">
+          <div><label for="item-quantity">QUANTITY *</label><input id="item-quantity" name="quantity" type="number" min="1" max="20" value="1" required></div>
+          <div><label for="order-preference">PREFERENCE</label><select id="order-preference" name="preference"><option>Pickup / in-store</option><option>Ask about delivery</option></select></div>
+        </div>
+
+        <label for="order-notes">ADDITIONAL NOTES</label>
+        <textarea id="order-notes" name="notes" rows="4" placeholder="Color, style, or other details (optional)"></textarea>
+
+        <button class="button button-primary submit-order" type="submit">Prepare order request <span>↗</span></button>
+        <p class="form-disclaimer">This is an order request, not a confirmed purchase. Vapor Spot will confirm stock, pricing, and pickup or delivery arrangements.</p>
+        <div class="order-result" id="order-result" role="status" aria-live="polite" hidden>
+          <strong>Your order request is ready.</strong>
+          <p id="order-summary"></p>
+          <button type="button" class="button button-primary" id="copy-order">Copy order details <span>⧉</span></button>
+          <a class="facebook-order-link" href="https://www.facebook.com/VPRSPT/" target="_blank" rel="noopener noreferrer">Open Vapor Spot Facebook <span>↗</span></a>
+          <small>Paste your copied order details into a Facebook message to send your request.</small>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-top"><a class="footer-logo" href="index.html">VAPOR<br>SPOT<span>.</span></a><p>OWN YOUR EVERYDAY.<br>MAKE YOUR OWN WAY.</p><a class="back-top" href="#top">BACK TO TOP ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> VAPOR SPOT. ALL RIGHTS RESERVED.</span><span>MADE FOR ESTANCIA, ILOILO.</span><a href="https://www.facebook.com/VPRSPT/" target="_blank" rel="noopener noreferrer">FACEBOOK ↗</a></div></footer>
+
+  <script src="js/order.js"></script>
+</body>
+</html>

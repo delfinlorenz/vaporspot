@@ -59,3 +59,12 @@ The photos from the uploaded `pictures` folder are now included and connected to
 
 ## Photo selection update
 All website photo placements use selected images from the supplied `pictures/` folder. The hero uses a wide store-interior photo; category cards use matching clothing, graphic tops, caps, and footwear photos; the lookbook gallery uses a varied mix of product and store photos; and the about section uses a store-interior photo. The supplied Vapor Spot logo is also used as the browser tab icon. Keep the `pictures/` folder beside `index.html`.
+
+
+## Order page
+A separate `order.html` page is included and linked from the homepage navigation and hero.
+- Clothing sizes: XS, S, M, L, XL, XXL
+- Slipper sizes: 37–45
+- Cap sizes: S, M, L, XL
+- The form prepares an order request that the customer can copy and paste into a message to the Vapor Spot Facebook page.
+- Orders are requests only. Vapor Spot must confirm stock, price, and pickup/delivery arrangements.
