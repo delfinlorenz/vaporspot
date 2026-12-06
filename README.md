@@ -68,3 +68,11 @@ A separate `order.html` page is included and linked from the homepage navigation
 - Cap sizes: S, M, L, XL
 - The form prepares an order request that the customer can copy and paste into a message to the Vapor Spot Facebook page.
 - Orders are requests only. Vapor Spot must confirm stock, price, and pickup/delivery arrangements.
+
+
+## Latest order form update
+- Added **Denim Jorts** as an order category with sizes **S, M, L, XL**.
+- The order page now loads every product photo in `pictures/` into the design selector. The Vapor Spot logo image is excluded.
+- Select a design photo, choose the item category (including Denim Jorts), then select the size and prepare the order request.
+
+- The Choose a product section now has a product-type dropdown: Shirt, Caps, Slippers, and Jorts. The selected type controls the size options.

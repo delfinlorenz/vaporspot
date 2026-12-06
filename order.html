@@ -56,44 +56,20 @@
         <label for="customer-phone">CONTACT NUMBER *</label>
         <input id="customer-phone" name="customerPhone" type="tel" placeholder="09XX XXX XXXX" autocomplete="tel" required>
 
-        <label for="item-category">WHAT ARE YOU ORDERING? *</label>
-        <select id="item-category" name="category" required>
-          <option value="Clothing">Clothing</option>
-          <option value="Slippers">Slippers</option>
-          <option value="Caps">Caps</option>
-        </select>
-
         <div class="product-picker" aria-labelledby="product-picker-title">
           <div class="product-picker-heading">
             <div><p class="eyebrow">PICK FROM OUR PHOTOS</p><h3 id="product-picker-title">Choose a product</h3></div>
             <span class="product-picker-note">TAP A PHOTO TO SELECT</span>
           </div>
-          <div class="product-grid" id="product-grid">
-            <button class="product-option" type="button" data-name="Classic Graphic Tee" data-category="Clothing" aria-pressed="false">
-              <img src="pictures/814575152_122294614832059466_5207917474777859004_n.jpg" alt="Graphic T-shirt product">
-              <span>Graphic Tee</span><small>CLOTHING</small>
-            </button>
-            <button class="product-option" type="button" data-name="Essential Streetwear Shirt" data-category="Clothing" aria-pressed="false">
-              <img src="pictures/813901328_122294616620059466_522475741462079061_n.jpg" alt="Streetwear shirts product">
-              <span>Streetwear Shirt</span><small>CLOTHING</small>
-            </button>
-            <button class="product-option" type="button" data-name="Casual Slippers" data-category="Slippers" aria-pressed="false">
-              <img src="pictures/814740737_122294614148059466_6879308955113678338_n.jpg" alt="Slippers product">
-              <span>Casual Slippers</span><small>SLIPPERS</small>
-            </button>
-            <button class="product-option" type="button" data-name="Everyday Slippers" data-category="Slippers" aria-pressed="false">
-              <img src="pictures/903612857_122303361200059466_4154983222789508648_n.jpg" alt="Colorful slippers collection">
-              <span>Slippers Collection</span><small>SLIPPERS</small>
-            </button>
-            <button class="product-option" type="button" data-name="Baseball Cap" data-category="Caps" aria-pressed="false">
-              <img src="pictures/855503828_122299945268059466_5019091587249821579_n.jpg" alt="Baseball caps product">
-              <span>Baseball Cap</span><small>CAPS</small>
-            </button>
-            <button class="product-option" type="button" data-name="Streetwear Caps" data-category="Caps" aria-pressed="false">
-              <img src="pictures/859475449_122299945292059466_8662911097288624940_n.jpg" alt="Streetwear caps collection">
-              <span>Streetwear Caps</span><small>CAPS</small>
-            </button>
-          </div>
+          <label for="item-category">SELECT PRODUCT TYPE *</label>
+          <select id="item-category" name="category" required>
+            <option value="">Choose product type</option>
+            <option value="Shirt">Shirt</option>
+            <option value="Caps">Caps</option>
+            <option value="Slippers">Slippers</option>
+            <option value="Jorts">Jorts</option>
+          </select>
+          <div class="product-grid" id="product-grid" aria-label="Available product design photos"></div>
           <p class="selected-product" id="selected-product" aria-live="polite">No product photo selected. You can also type an item name below.</p>
         </div>
 
@@ -104,7 +80,7 @@
         <select id="item-size" name="size" required aria-describedby="size-help">
           <option value="">Choose a size</option>
         </select>
-        <small class="field-help" id="size-help">Choose a category to see its available size options.</small>
+        <small class="field-help" id="size-help">Choose a category to see its available size options. Select any photo to choose that design.</small>
 
         <div class="form-row">
           <div><label for="item-quantity">QUANTITY *</label><input id="item-quantity" name="quantity" type="number" min="1" max="20" value="1" required></div>
