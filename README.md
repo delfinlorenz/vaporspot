@@ -76,3 +76,12 @@ A separate `order.html` page is included and linked from the homepage navigation
 - Select a design photo, choose the item category (including Denim Jorts), then select the size and prepare the order request.
 
 - The Choose a product section now has a product-type dropdown: Shirt, Caps, Slippers, and Jorts. The selected type controls the size options.
+
+## Order page upgrade
+- Quick size guide now includes Jorts (S–XL).
+- Product type dropdown (or the filter chips) sorts the design photos by Shirt, Caps, Slippers or Jorts.
+- Every design has a real name instead of "Design 01"; picking a photo auto-selects its product type and shows a preview.
+- Add several items to one order, remove items, and the details are remembered for next time.
+- Store-interior photos are not listed as products (edit the `catalog` list in `js/order.js` to change this).
+- Prices: shirts, caps and slippers ₱350; jorts ₱499. A running total is shown and sent with the order.
+- Choosing "Ask about delivery" reveals required address fields (street, barangay, town, province, landmark).
